@@ -1,2 +1,13 @@
-# guess-the-number-cpp
-Add a README file
+Guess The Number 🎮
+Это моя первая игра на C++.
+
+Как играть:
+Запусти программу в Visual Studio
+Введи число
+Попробуй угадать секретное число
+Используемые технологии:
+C++
+Visual Studio Community
+Автор:
+
+Начинающий разработчик
